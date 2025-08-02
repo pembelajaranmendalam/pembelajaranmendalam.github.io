@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Edukasi Pembelajaran Mendalam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .module-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .module-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="about_me.html" class="text-gray-600 hover:text-blue-600 transition">About Me</a>
+                <a href="kontak.html" class="text-gray-600 hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="about_me.html" class="block py-2 text-gray-600 hover:text-blue-600">About Me</a>
+            <a href="kontak.html" class="block py-2 text-gray-600 hover:text-blue-600">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        
+        <!-- Hero Section -->
+        <section id="dashboard" class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">Membangun Masa Depan Pendidikan</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Sebuah platform terintegrasi untuk menerapkan Pola Pikir Bertumbuh dan Pembelajaran Mendalam di setiap satuan pendidikan.</p>
+        </section>
+
+        <!-- Modules Grid -->
+        <section class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Modul 1: Pola Pikir Bertumbuh -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul1.html'">
+                <div class="p-6 bg-gradient-to-br from-green-400 to-blue-500 text-white">
+                    <i class="fas fa-brain text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 1: Pola Pikir Bertumbuh</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Kembangkan keyakinan bahwa kemampuan dapat tumbuh melalui usaha dan dedikasi.</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+
+            <!-- Modul 2: Pembelajaran Mendalam -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul2.html'">
+                <div class="p-6 bg-gradient-to-br from-purple-500 to-indigo-600 text-white">
+                    <i class="fas fa-lightbulb text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 2: Pembelajaran Mendalam</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Rancang pengalaman belajar yang berkesadaran, bermakna, dan menggembirakan.</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+
+            <!-- Modul 3: Visi, Misi, & Tujuan -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul3.html'">
+                <div class="p-6 bg-gradient-to-br from-yellow-400 to-orange-500 text-white">
+                    <i class="fas fa-bullseye text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 3: Visi, Misi, & Tujuan</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Selaraskan arah satuan pendidikan dengan prinsip pembelajaran transformatif.</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+
+            <!-- Modul 4: Pemanfaatan Digital -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul4.html'">
+                <div class="p-6 bg-gradient-to-br from-red-500 to-pink-500 text-white">
+                    <i class="fas fa-laptop-code text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 4: Strategi Pengelolaan Pembelajaran Mendalam</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Pimpin transformasi digital untuk mempercepat dan memperdalam pembelajaran.</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+
+            <!-- Modul 5: Inkuiri Kolaboratif -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul5.html'">
+                <div class="p-6 bg-gradient-to-br from-teal-400 to-cyan-500 text-white">
+                    <i class="fas fa-users text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 5: Inkuiri Kolaboratif</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Gunakan siklus terstruktur untuk refleksi dan perbaikan praktik secara bersama.</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+
+            <!-- Modul 6: EDUKASI : PEMBELAJARAN MENDALAM -->
+            <div class="module-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="location.href='modul6.html'">
+                <div class="p-6 bg-gradient-to-br from-gray-700 to-gray-800 text-white">
+                    <i class="fas fa-chalkboard-teacher text-4xl mb-3"></i>
+                    <h3 class="text-2xl font-bold">Modul 6: Edukasi Pembelajaran Mendalam</h3>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 mb-4">Terapkan strategi mengajar yang efektif untuk pembelajar dewasa (pendidik).</p>
+                    <span class="font-semibold text-blue-600">Selengkapnya &rarr;</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Profil Lulusan Section -->
+        
+        <!-- Kontak Section -->
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

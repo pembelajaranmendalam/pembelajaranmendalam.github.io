@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 6: Edukasi Pembelajaran Mendalam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="about_me.html" class="text-gray-600 hover:text-blue-600 transition">About Me</a>
+                <a href="kontak.html" class="text-gray-600 hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="about_me.html" class="block py-2 text-gray-600 hover:text-blue-600">About Me</a>
+            <a href="kontak.html" class="block py-2 text-gray-600 hover:text-blue-600">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Modul 6: Edukasi Pembelajaran Mendalam</h2>
+            <div class="flex justify-center mb-6">
+                <img src="https://iili.io/FrXGkf1.png" alt="Gambar Penjelasan Strategi Mengajar Orang Dewasa" class="max-w-full h-auto rounded-lg shadow-md">
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Strategi Mengajar Orang Dewasa (Andragogi)</h3>
+            
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧠 A. Karakteristik Pembelajar Dewasa (Knowles, 1980–1984)</h4>
+                <p class="mb-3 text-gray-700">👤 Konsep Diri (Self-Concept)</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Dewasa: mandiri, mampu mengatur diri.</li>
+                    <li>Menginginkan perlakuan sebagai pribadi yang cakap.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">📚 Pengalaman (Experience)</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Kaya pengalaman → sumber belajar utama.</li>
+                    <li>Belajar efektif jika melibatkan pengalaman hidup mereka.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">⏳ Kesiapan Belajar (Readiness to Learn)</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Belajar ketika dibutuhkan untuk kehidupan nyata.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">🎯 Orientasi Belajar (Orientation to Learning)</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Fokus pada pemecahan masalah, bukan materi pelajaran semata.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">💡 Motivasi (Motivation to Learn)</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Lebih digerakkan oleh motivasi internal seperti kepuasan kerja dan kualitas hidup.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧩 B. Prinsip-Prinsip Pembelajaran Orang Dewasa (Andragogi)</h4>
+                <p class="mb-3 text-gray-700">🟦 4 Prinsip Dasar (Knowles, 1984):</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>🤝 Keterlibatan dalam perencanaan dan evaluasi pembelajaran.</li>
+                    <li>🧠 Pengalaman sebagai dasar belajar.</li>
+                    <li>📈 Relevansi terhadap kehidupan nyata.</li>
+                    <li>🧩 Berbasis Masalah bukan berbasis konten.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🎓 C. Strategi Pembelajaran Efektif Bagi Orang Dewasa</h4>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Strategi</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Tujuan & Alasan</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Cara Menerapkan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🌍 Kaitkan dengan Dunia Nyata</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Dewasa ingin tahu “apa manfaatnya bagi saya?”</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Jelaskan relevansi, gunakan studi kasus</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🧓 Manfaatkan Pengalaman Peserta</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Memperkuat makna & koneksi</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Diskusi, pengajaran sebaya, validasi pengalaman</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🎛 Dorong Pengarahan Diri</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Dewasa ingin punya kendali</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Beri pilihan, tujuan belajar pribadi, kontrak belajar</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🎭 Pembelajaran Aktif & Berbasis Pengalaman</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Belajar paling baik saat melakukan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Simulasi, tanya jawab, trial & error</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🤝 Kolaboratif</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Belajar dari sesama peserta</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Diskusi kelompok, peer coaching, komunitas belajar</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">🗣 Umpan Balik & Refleksi</td>
+                                <td class="py-2 px-4 text-gray-700">Memperkuat pemahaman</td>
+                                <td class="py-2 px-4 text-gray-700">Penilaian diri, jurnal refleksi, umpan balik spesifik</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">🔥 Motivasi Intrinsik</td>
+                                <td class="py-2 px-4 text-gray-700">Fokus pada nilai & pertumbuhan pribadi</td>
+                                <td class="py-2 px-4 text-gray-700">Hubungkan dengan tujuan pribadi, rayakan pencapaian</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🛠 D. Teknik & Metode Pembelajaran Orang Dewasa</h4>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Metode</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Tujuan & Contoh Penerapan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🗨️ Diskusi Kelompok</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Tukar ide & solusi (3–5 orang) → pelatihan guru</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">📁 Studi Kasus</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Latih analisis & tanggung jawab → kajian kasus nyata</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🎬 Simulasi</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Praktik penanganan konflik atau proses kerja</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🎭 Bermain Peran</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Tumbuhkan empati dan pemahaman situasional</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">👥 Proyek Kolaboratif</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Rancang proyek bersama → perkuat kerja tim</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🧩 Problem-Based Learning (PBL)</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Hadapi masalah kompleks tanpa satu jawaban</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">✍️ Refleksi Terbimbing</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Menulis pengalaman & evaluasi diri bersama fasilitator</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🧠 Sumber Daya Ahli</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Narasumber memperkaya wawasan praktis</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">🎉 Ice Breaking</td>
+                                <td class="py-2 px-4 text-gray-700">Mencairkan suasana → tingkatkan fokus & motivasi</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🎬 E. Simulasi Mengajar Orang Dewasa</h4>
+                <p class="mb-3 text-gray-700">📌 Tujuan: Melatih kemampuan fasilitasi, membangun kepercayaan diri, & menerima umpan balik.</p>
+                <p class="mb-3 text-gray-700 mt-4">📋 Langkah-Langkah Simulasi:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Pembukaan & Ice Breaking – 5 menit</li>
+                    <li>Tujuan & Agenda – 3 menit</li>
+                    <li>Penyampaian Materi – 15 menit</li>
+                    <li>Simulasi Praktik – 20 menit</li>
+                    <li>Refleksi & Umpan Balik – 10 menit</li>
+                    <li>Penutup – 5 menit</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">✅ Terdapat lembar observasi, kriteria umpan balik, dan refleksi akhir sebagai bagian integral kegiatan ini.</p>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="https://drive.google.com/drive/folders/1yUD_gSw_CDxiRcBAqxh6S5ljJEGHw5l0?usp=sharing" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition inline-flex items-center">
+                    <i class="fas fa-download mr-2"></i> Download File Modul 6
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

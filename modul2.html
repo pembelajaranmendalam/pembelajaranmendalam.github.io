@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 2: Pembelajaran Mendalam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="index.html#profil" class="text-gray-600 hover:text-blue-600 transition">Profil Lulusan</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Masuk</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="index.html#profil" class="block py-2 text-gray-600 hover:text-blue-600">Profil Lulusan</a>
+            <a href="#" class="block mt-2 bg-blue-600 text-white px-4 py-2 rounded-lg text-center">Masuk</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Modul 2: Pembelajaran Mendalam</h2>
+            <div class="flex justify-center mb-6">
+                <img src="https://iili.io/FrarHTx.png" alt="Gambar Penjelasan Pembelajaran Mendalam" class="max-w-full h-auto rounded-lg shadow-md">
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Pembelajaran Mendalam: Menuju Pendidikan Bermutu untuk Semua 🌍📚</h3>
+            
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">1. Pendahuluan</h4>
+                <p class="mb-3 text-gray-700">Indonesia menghadapi tantangan besar dalam dunia pendidikan, seperti rendahnya literasi, numerasi, dan keterampilan berpikir tingkat tinggi di kalangan siswa 🇮🇩. Hasil PISA 2022 menunjukkan bahwa mayoritas siswa hanya menguasai keterampilan berpikir tingkat rendah (LOTS), sementara hanya sedikit yang mampu menguasai keterampilan berpikir tingkat tinggi (HOTS) 📉.</p>
+                <p class="mb-3 text-gray-700">Untuk mengatasi tantangan ini, pendidikan di Indonesia perlu bertransformasi melalui Pembelajaran Mendalam (PM), yang bertujuan untuk menciptakan proses pembelajaran yang berkesadaran, bermakna, dan menggembirakan. Ini diharapkan akan membentuk siswa yang tidak hanya cerdas tetapi juga kritis, kreatif, dan adaptif 💡.</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">2. Konsep Pembelajaran Mendalam (PM)</h4>
+                <p class="mb-3 text-gray-700">PM adalah pendekatan yang menekankan pada penciptaan suasana belajar yang holistik, mencakup empat dimensi:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Olah Pikir: Pengembangan kemampuan kognitif, analitis, dan pemecahan masalah 🧠.</li>
+                    <li>Olah Hati: Pembentukan budi pekerti, moral, dan spiritual 💖.</li>
+                    <li>Olah Rasa: Mengembangkan empati, estetika, dan hubungan sosial 🤝.</li>
+                    <li>Olah Raga: Meningkatkan kesehatan fisik dan mental 🏃‍♂️.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">PM juga memfokuskan pada pengalaman belajar yang menyeluruh, dari memahami, mengaplikasikan, hingga merefleksi materi yang dipelajari. Prinsip ini bertujuan untuk membentuk siswa yang tidak hanya tahu, tetapi juga tahu bagaimana mengaplikasikan pengetahuan mereka dalam kehidupan nyata 🌱.</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">3. Kerangka Kerja PM</h4>
+                <p class="mb-3 text-gray-700">Ada empat komponen utama dalam kerangka PM:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Dimensi Profil Lulusan: Meliputi nilai-nilai seperti keimanan, kreativitas, kolaborasi, kemandirian, dan komunikasi 🗣️.</li>
+                    <li>Prinsip Pembelajaran: Berkesadaran, bermakna, dan menggembirakan 🌟.</li>
+                    <li>Pengalaman Belajar: Menghubungkan pengetahuan dengan kehidupan nyata dan memberikan kesempatan untuk refleksi 🧘‍♂️.</li>
+                    <li>Kerangka Pembelajaran: Fokus pada praktik pedagogis, lingkungan pembelajaran, kemitraan pembelajaran, dan pemanfaatan teknologi digital 🖥️.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">4. Implementasi Pembelajaran Mendalam</h4>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Peran Guru: Guru harus mengurangi beban administratif dan lebih fokus pada pengembangan kreativitas dan pembelajaran kritis. Pengembangan kapasitas guru melalui pelatihan yang relevan sangat penting 🔑.</li>
+                    <li>Pemanfaatan Teknologi: Teknologi digital perlu dimanfaatkan untuk mempercepat dan mempermudah proses pembelajaran serta meningkatkan interaksi di antara siswa dan guru 🌐.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">5. Rekomendasi dan Tahapan Implementasi</h4>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Tahapan Implementasi: PM perlu diterapkan secara bertahap di setiap jenjang pendidikan dengan melibatkan semua pihak terkait—guru, orang tua, dan masyarakat 👥.</li>
+                    <li>Evaluasi dan Asesmen: Asesmen formatif dan sumatif harus dilaksanakan dengan fokus pada asesmen otentik dan memberikan umpan balik untuk memperbaiki proses pembelajaran 🔄.</li>
+                </ul>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="https://drive.google.com/drive/folders/1cUlP-M4VXaEIzu9gh7qBv4EXmWeGYUpc?usp=sharing" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition inline-flex items-center">
+                    <i class="fas fa-download mr-2"></i> Download File Modul 2
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="about_me.html" class="text-gray-600 hover:text-blue-600 transition">About Me</a>
+                <a href="kontak.html" class="text-gray-600 hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="about_me.html" class="block py-2 text-gray-600 hover:text-blue-600">About Me</a>
+            <a href="kontak.html" class="block py-2 text-gray-600 hover:text-blue-600">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">About This Platform</h2>
+            <p class="text-gray-700 mb-6 text-center">Selamat datang di Platform Edukasi Pembelajaran Mendalam. Kami hadir untuk mendukung transformasi pendidikan di Indonesia.</p>
+
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Judul Aplikasi: Platform Edukasi Pembelajaran Mendalam</h3>
+                <p class="text-gray-700 mb-4">Aplikasi ini dirancang sebagai pusat sumber daya terintegrasi untuk pendidik dan pemimpin sekolah yang berkomitmen pada peningkatan kualitas pendidikan melalui penerapan Pola Pikir Bertumbuh (Growth Mindset) dan prinsip Pembelajaran Mendalam (Deep Learning).</p>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Fungsi Utama Aplikasi:</h3>
+                <ul class="list-none space-y-4">
+                    <li class="flex items-start">
+                        <i class="fas fa-brain text-blue-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Membangun Pola Pikir Bertumbuh (Growth Mindset)</h4>
+                            <p class="text-gray-700">Membantu pengguna mengembangkan keyakinan bahwa kemampuan dapat tumbuh melalui usaha dan dedikasi, yang merupakan fondasi penting untuk pembelajaran berkelanjutan.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-lightbulb text-purple-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Merancang Pembelajaran Mendalam (Deep Learning)</h4>
+                            <p class="text-gray-700">Menyediakan alat dan panduan untuk merancang pengalaman belajar yang berkesadaran, bermakna, dan menggembirakan, berpusat pada pengembangan kompetensi holistik siswa.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-bullseye text-orange-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Menyelaraskan Visi, Misi, & Tujuan (VMT) Pendidikan</h4>
+                            <p class="text-gray-700">Membantu satuan pendidikan merumuskan ulang dan menyelaraskan VMT mereka dengan prinsip-prinsip pembelajaran transformatif, memastikan arah yang jelas dan terpadu.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-laptop-code text-red-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Memanfaatkan Digital dalam Edukasi</h4>
+                            <p class="text-gray-700">Menyajikan strategi dan direktori alat digital yang tepat untuk mempercepat dan memperdalam proses pembelajaran, serta mengoptimalkan kolaborasi manusia-mesin.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-users text-teal-600 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Mendorong Inkuiri Kolaboratif</h4>
+                            <p class="text-gray-700">Memfasilitasi siklus terstruktur untuk refleksi, perbaikan praktik, dan pembelajaran bersama di antara seluruh komunitas sekolah.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-chalkboard-teacher text-gray-700 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-lg text-gray-800">Edukasi Pembelajar Dewasa (Andragogi)</h4>
+                            <p class="text-gray-700">Menyediakan modul dan strategi mengajar yang efektif untuk pengembangan profesional pendidik, mengakui peran mereka sebagai pembelajar dewasa.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">8 Dimensi Profil Lulusan</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4 rounded-lg bg-blue-50">
+                    <i class="fas fa-hands-praying text-3xl text-blue-500 mb-2"></i>
+                    <h4 class="font-semibold">Keimanan & Ketakwaan</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-green-50">
+                    <i class="fas fa-globe-asia text-3xl text-green-500 mb-2"></i>
+                    <h4 class="font-semibold">Kewargaan</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-purple-50">
+                    <i class="fas fa-search text-3xl text-purple-500 mb-2"></i>
+                    <h4 class="font-semibold">Penalaran Kritis</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-yellow-50">
+                    <i class="fas fa-paint-brush text-3xl text-yellow-500 mb-2"></i>
+                    <h4 class="font-semibold">Kreativitas</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-red-50">
+                    <i class="fas fa-handshake text-3xl text-red-500 mb-2"></i>
+                    <h4 class="font-semibold">Kolaborasi</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-indigo-50">
+                    <i class="fas fa-user-astronaut text-3xl text-indigo-500 mb-2"></i>
+                    <h4 class="font-semibold">Kemandirian</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-pink-50">
+                    <i class="fas fa-heartbeat text-3xl text-pink-500 mb-2"></i>
+                    <h4 class="font-semibold">Kesehatan</h4>
+                </div>
+                <div class="p-4 rounded-lg bg-teal-50">
+                    <i class="fas fa-comments text-3xl text-teal-500 mb-2"></i>
+                    <h4 class="font-semibold">Komunikasi</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

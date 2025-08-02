@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 4: Strategi Pengelolaan Pembelajaran Mendalam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="index.html#profil" class="text-gray-600 hover:text-blue-600 transition">Profil Lulusan</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Masuk</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="index.html#profil" class="block py-2 text-gray-600 hover:text-blue-600">Profil Lulusan</a>
+            <a href="#" class="block mt-2 bg-blue-600 text-white px-4 py-2 rounded-lg text-center">Masuk</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Modul 4: Strategi Pengelolaan Pembelajaran Mendalam</h2>
+            <div class="flex justify-center mb-6">
+                <img src="https://iili.io/Frcm2se.png" alt="Gambar Penjelasan Pemanfaatan Digital" class="max-w-full h-auto rounded-lg shadow-md">
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">STRATEGI PENGELOLAAN PEMBELAJARAN MENDALAM</h3>
+            
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🔍 1. Apa Itu Pembelajaran Mendalam?</h4>
+                <p class="mb-3 text-gray-700">Pembelajaran Mendalam bukan sekadar perubahan metode mengajar. Ini adalah transformasi sistemik yang menyeluruh di satuan pendidikan untuk menciptakan pembelajaran:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>💡 Bermakna</li>
+                    <li>📈 Berdampak</li>
+                    <li>🔁 Berkelanjutan</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">Peran kepala sekolah sangat krusial sebagai pemimpin perubahan untuk memastikan integrasi seluruh komponen pendukung.</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧩 2. 5 Pilar Penting Pembelajaran Mendalam (Quinn & McEachen, 2020)</h4>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">🧱 Komponen</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">🎯 Fokus Utama</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🔭 Visi & Tujuan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Visi yang jelas dan dipahami semua pihak</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🧑‍🏫 Kepemimpinan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Pemimpin yang inspiratif, adaptif, dan memberdayakan</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🤝 Budaya Kolaborasi</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Sinergi guru-murid-orang tua-komunitas</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">🧠 Kedalaman Belajar</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Pembelajaran kontekstual, berbasis proyek dan kritis</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">📊 Evaluasi Baru</td>
+                                <td class="py-2 px-4 text-gray-700">Penilaian otentik, formatif, dan reflektif</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🔄 3. Dinamika Perubahan dalam PM (Pembelajaran Mendalam)</h4>
+                <p class="mb-3 text-gray-700">🌀 3 FASE TRANSFORMASI:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>✨ Kejelasan (Clarity): Visi SMART dan dipahami bersama</li>
+                    <li>🌱 Kedalaman (Depth): Strategi pembelajaran aktif, proyek, dan kolaboratif</li>
+                    <li>♻️ Keberlanjutan (Sustainability): Evaluasi rutin dan refleksi untuk perbaikan</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">🔹 Kepala Sekolah → fasilitator utama perubahan ini!</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧠 4. Analisis Satuan Pendidikan</h4>
+                <p class="mb-3 text-gray-700">🔍 Kepala sekolah wajib melakukan:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>🔧 Evaluasi sumber daya (manusia, finansial, teknologi, sarpras)</li>
+                    <li>📉 Identifikasi kebutuhan dan kapasitas sekolah</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">📊 Gunakan alat analisis:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>SWOT (Strengths, Weaknesses, Opportunities, Threats)</li>
+                    <li>SOAR (Strengths, Opportunities, Aspirations, Results)</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">📌 Tujuan: Menyusun strategi yang relevan dan efektif mendukung PM</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧠📊 5. Contoh Analisis SWOT untuk Pembelajaran Mendalam</h4>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Elemen</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">💪 Strength</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">⚠️ Weakness</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">🌟 Opportunity</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">⚡ Threat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Praktik Pedagogis</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Guru terlatih</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Kurikulum lama</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Pelatihan TIK</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Resistensi guru</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">Lingkungan Belajar</td>
+                                <td class="py-2 px-4 text-gray-700">Kelas inklusif</td>
+                                <td class="py-2 px-4 text-gray-700">Minim teknologi</td>
+                                <td class="py-2 px-4 text-gray-700">Dukungan orang tua</td>
+                                <td class="py-2 px-4 text-gray-700">Keterbatasan sarpras</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">📝 KESIMPULAN</h4>
+                <p class="mb-3 text-gray-700">✔️ Pembelajaran Mendalam adalah proses strategis yang:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Melibatkan semua elemen sekolah</li>
+                    <li>Butuh kepemimpinan visioner</li>
+                    <li>Wajib ditopang evaluasi berkelanjutan</li>
+                    <li>Fokus pada pembelajaran bermakna, aktif, dan kolaboratif</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">🎯 Tujuan akhirnya: Meningkatkan kualitas belajar murid secara menyeluruh.</p>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="https://drive.google.com/drive/folders/1ENCLGcfHK3-D-QXbiTSHr5wY9GurKQgv?usp=sharing" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition inline-flex items-center">
+                    <i class="fas fa-download mr-2"></i> Download File Modul 4
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

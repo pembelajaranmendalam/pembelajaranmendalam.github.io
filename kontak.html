@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="index.html#profil" class="text-gray-600 hover:text-blue-600 transition">About Me</a>
+                <a href="index.html#kontak" class="text-gray-600 hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="index.html#profil" class="block py-2 text-gray-600 hover:text-blue-600">About Me</a>
+            <a href="index.html#kontak" class="block py-2 text-gray-600 hover:text-blue-600">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-center mb-8 text-gray-900">Kontak</h2>
+            <div class="text-center text-gray-700 space-y-4">
+                <p class="font-semibold">Fudak Winduko</p>
+                <p><i class="fas fa-envelope mr-2"></i> fudakwinduko93@guru.sd.belajar.id</p>
+                <p><i class="fas fa-phone mr-2"></i> <a href="https://api.whatsapp.com/send/?phone=6282142107586&text=Asalamualaikum Saya Adalah Pengguna 0EDUKASI Pembelajaran Mendalam Ingin mengirimkan kritik dan saran&type=phone_number&app_absent=0" target="_blank" class="text-blue-600 hover:underline">+62 821-4210-7586</a></p>
+                <p><i class="fas fa-map-marker-alt mr-2"></i> Jl. Basuki Rahmad No.5, Ngadirejo, Kecamatan Wonoasri, Kabupaten Madiun, Provinsi Jawa Timur</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

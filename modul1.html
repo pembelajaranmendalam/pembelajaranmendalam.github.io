@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 1: Pola Pikir Bertumbuh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="index.html#profil" class="text-gray-600 hover:text-blue-600 transition">Profil Lulusan</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Masuk</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="index.html#profil" class="block py-2 text-gray-600 hover:text-blue-600">Profil Lulusan</a>
+            <a href="#" class="block mt-2 bg-blue-600 text-white px-4 py-2 rounded-lg text-center">Masuk</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Modul 1: Pola Pikir Bertumbuh (Growth Mindset)</h2>
+            <div class="flex justify-center mb-6">
+                <img src="https://iili.io/Fr7HBj9.png" alt="Gambar Penjelasan Growth Mindset" class="max-w-full h-auto rounded-lg shadow-md">
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">📌 RINGKASAN UTAMA MODUL: Pola Pikir Bertumbuh (Growth Mindset)</h3>
+            
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">1. Latar Belakang</h4>
+                <ul class="list-disc list-inside text-gray-700 space-y-1">
+                    <li>Berdasarkan hasil PISA 2018, hanya 29% murid Indonesia memiliki growth mindset, menempati peringkat ke-3 terendah dari 6 negara dengan persentase rendah.</li>
+                    <li>Terdapat korelasi positif antara growth mindset dengan hasil akademik yang lebih tinggi.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">2. Konsep Pola Pikir Bertumbuh</h4>
+                <p class="text-gray-700 mb-2">🧠 Definisi:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Mindset adalah keyakinan yang memengaruhi cara seseorang memandang masalah dan mengambil tindakan. Terdapat dua jenis pola pikir:</li>
+                    <ul class="list-circle list-inside ml-8 space-y-1">
+                        <li>Pola Pikir Tetap (Fixed Mindset): percaya bahwa kecerdasan dan kemampuan bersifat tetap.</li>
+                        <li>Pola Pikir Bertumbuh (Growth Mindset): percaya bahwa kecerdasan dan kemampuan bisa dikembangkan melalui usaha dan belajar.</li>
+                    </ul>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">🔁 Transformasi dari Fixed ke Growth Mindset:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Mengenali suara negatif dalam diri.</li>
+                    <li>Menyadari bahwa selalu ada pilihan untuk berubah.</li>
+                    <li>Menanggapi suara negatif dengan afirmasi positif.</li>
+                    <li>Bertindak sesuai dengan keyakinan untuk tumbuh.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">🗣️ Contoh Suara Pola Pikir:</p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Pola Pikir Tetap</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Pola Pikir Bertumbuh</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">“Kalau saya gagal, berarti saya tidak mampu.”</td>
+                                <td class="py-2 px-4 border-b text-gray-700">“Kalau saya gagal, berarti saya harus belajar dan mencoba lagi.”</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">“Kesalahan menunjukkan kelemahan.”</td>
+                                <td class="py-2 px-4 text-gray-700">“Kesalahan adalah bagian dari proses belajar.”</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">3. Intervensi Pola Pikir</h4>
+                <p class="text-gray-700 mb-2">💡 Tujuan:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Membantu murid menghadapi tantangan dengan keyakinan bahwa kemampuan bisa berkembang.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">📋 Langkah Intervensi:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Dorong murid untuk mencoba kembali setelah gagal.</li>
+                    <li>Berikan pujian proses, bukan pujian pribadi.</li>
+                    <li>Edukasi murid tentang perbedaan pola pikir tetap dan bertumbuh.</li>
+                    <li>Ajarkan bahwa kesalahan adalah cara otak belajar.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">👏 Contoh Pujian:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li><span class="text-red-600">❌ “Kamu memang pintar”</span> ➡️ Mengarah ke pola pikir tetap.</li>
+                    <li><span class="text-green-600">✅ “Kamu pasti sudah bekerja keras”</span> ➡️ Mendukung pola pikir bertumbuh.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">4. Komunitas Belajar:</h4>
+                <p class="text-gray-700 mb-2">Untuk membangun growth mindset, dibutuhkan ekosistem yang mendukung, yaitu:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Hubungan guru dan murid yang saling percaya.</li>
+                    <li>Kolaborasi antar guru.</li>
+                    <li>Keterlibatan orang tua.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">5. Konsep Tambahan Pendukung Growth Mindset</h4>
+                <ul class="list-disc list-inside text-gray-700 space-y-1">
+                    <li>📌 Productive Failure – Kesalahan saat belajar dapat meningkatkan pemahaman.</li>
+                    <li>📌 The Power of Yet – Menambahkan kata “belum” (yet) memberi harapan untuk terus belajar.</li>
+                    <li>📌 TARGET (Prof. Carole Ames) – Membedakan Target Performa (nilai akhir) dengan Target Pembelajaran (proses belajar).</li>
+                    <li>📌 Pembelajaran Berbasis Otak & Neurosains – Otak berkembang saat seseorang terus mencoba.</li>
+                    <li>📌 Mathematical Mindset (Jo Boaler) – Otak lebih aktif saat murid membuat kesalahan matematika dan mencoba lagi.</li>
+                    <li>📌 Mind Mapping (Tony Buzan) – Visualisasi pembelajaran sesuai dengan cara kerja alami otak.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">6. Pola Pikir Bertumbuh dalam Pembelajaran Mendalam</h4>
+                <p class="text-gray-700 mb-2">🎯 Dampak pada Pembelajaran:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Mengubah surface learning menjadi deep learning.</li>
+                    <li>Membantu siswa melewati zona takut menuju zona belajar.</li>
+                    <li>Mendorong praktik pedagogis yang inovatif dan kolaboratif.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">📚 Empat Kerangka Pembelajaran:</p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Aspek</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Peran Pola Pikir Bertumbuh</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Praktik Pedagogis</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Mendorong pemecahan masalah, eksplorasi ide, dan penggunaan mind map.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Lingkungan Belajar</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Membangun iklim belajar yang positif dan kolaboratif.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Kemitraan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Diperlukan rasa saling percaya antara guru, murid, dan orang tua.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">Pemanfaatan Digital</td>
+                                <td class="py-2 px-4 text-gray-700">Membangun digital mindset untuk kolaborasi manusia-mesin.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">7. Pola Pikir Bertumbuh untuk Kreativitas</h4>
+                <p class="text-gray-700 mb-2">🔁 Siklus Kreativitas:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Iterasi: Mengulang proses.</li>
+                    <li>Kreativitas: Menemukan cara baru.</li>
+                    <li>Inovasi: Menciptakan solusi baru dan lebih baik.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">🔧 Alat Bantu:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Metode CREATE sebagai kerangka berpikir kreatif (belum dijabarkan dalam dokumen, namun konteksnya merujuk pada eksplorasi ide secara sistematis).</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">8. Pola Pikir Bertumbuh untuk Pengetahuan, Nilai, dan Karakter</h4>
+                <p class="text-gray-700 mb-2">📌 Komponen Karakter (Lickona & Davidson):</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Karakter Moral: Melakukan hal benar.</li>
+                    <li>Karakter Performa: Menjadi yang terbaik.</li>
+                </ul>
+                <p class="text-gray-700 mb-2 mt-4">🔄 Integrasi dalam Akademik:</p>
+                <p class="text-gray-700 mb-2">Murid tidak hanya belajar ilmu, tetapi juga nilai-nilai. Setiap pelajaran harus dikaitkan dengan:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Relevansi dalam kehidupan nyata.</li>
+                    <li>Dampak positif/negatif dari penerapannya.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">9. Delapan Profil Pelajar Pancasila & Kaitannya dengan Growth Mindset:</h4>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Profil</th>
+                                <th class="py-2 px-4 border-b text-left text-gray-600 font-semibold">Peran Pola Pikir Bertumbuh</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Keimanan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Membentuk akhlak dan spiritualitas.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Kewargaan</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Bertanggung jawab terhadap masyarakat.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Kreativitas</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Menciptakan ide-ide baru meski penuh tantangan.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Penalaran Kritis</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Membutuhkan kegigihan dalam analisis dan evaluasi.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Komunikasi</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Berani menyampaikan pendapat dan mendengarkan.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Kolaborasi</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Menjalin hubungan dalam tim.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 border-b text-gray-700">Kemandirian</td>
+                                <td class="py-2 px-4 border-b text-gray-700">Percaya bahwa kemampuan bisa diasah.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 px-4 text-gray-700">Kesehatan</td>
+                                <td class="py-2 px-4 text-gray-700">Berpikir positif dan menjaga keseimbangan emosi.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="https://docs.google.com/document/d/1f84pb5VyQxVyYXCL0sQ-hu7ad052MajS/edit?usp=drive_link&ouid=117954186975772932937&rtpof=true&sd=true" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition inline-flex items-center">
+                    <i class="fas fa-download mr-2"></i> Download Ringkasan Modul 1
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 

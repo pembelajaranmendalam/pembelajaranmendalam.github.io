@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 5: Inkuiri Kolaboratif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-graduation-cap text-3xl text-blue-600"></i>
+                <h1 class="text-2xl font-bold text-gray-800">Edukasi Pembelajaran Mendalam</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html#dashboard" class="text-gray-600 hover:text-blue-600 transition">Dashboard</a>
+                <a href="index.html#profil" class="text-gray-600 hover:text-blue-600 transition">Profil Lulusan</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Masuk</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="index.html#dashboard" class="block py-2 text-gray-600 hover:text-blue-600">Dashboard</a>
+            <a href="index.html#profil" class="block py-2 text-gray-600 hover:text-blue-600">Profil Lulusan</a>
+            <a href="#" class="block mt-2 bg-blue-600 text-white px-4 py-2 rounded-lg text-center">Masuk</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <section class="bg-white p-8 rounded-xl shadow-lg mb-8">
+            <button onclick="history.back()" class="mb-6 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition flex items-center">
+                <i class="fas fa-arrow-left mr-2"></i> Kembali
+            </button>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Modul 5: Inkuiri Kolaboratif</h2>
+            <div class="flex justify-center mb-6">
+                <img src="https://iili.io/FrVj3l9.png" alt="Gambar Penjelasan Inkuiri Kolaboratif" class="max-w-full h-auto rounded-lg shadow-md">
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-4">Menyemai Pembelajaran Mendalam Melalui Inkuiri Kolaboratif</h3>
+            
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">👩‍🏫 A. Konsep dan Tahapan Inkuiri Kolaboratif</h4>
+                <p class="mb-3 text-gray-700">Bayangkan ada seorang guru bernama Bu Nara, yang haus akan perubahan. Ia ingin murid-muridnya tidak hanya pintar secara akademik, tapi juga kritis, kreatif, dan peduli. Untuk itu, ia mempelajari pendekatan Inkuiri Kolaboratif, sebuah metode pembelajaran yang mengedepankan refleksi profesional secara bersama-sama dan didorong oleh bukti hasil belajar murid.</p>
+                <p class="mb-3 text-gray-700">🔍 Apa itu Inkuiri Kolaboratif?</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Proses eksplorasi pemikiran dan praktik guru yang dilakukan bersama, melalui dialog reflektif, untuk menciptakan strategi pembelajaran yang berdampak langsung pada hasil belajar murid.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">🔄 Empat Tahapan Inkuiri Kolaboratif</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li><strong>Identifikasi (Identify)</strong><br>Bu Nara dan timnya mulai dengan mengenali kondisi dan kebutuhan murid. Mereka menanyakan: "Apa yang sebenarnya dibutuhkan murid?" Tujuannya? Menentukan sasaran belajar yang relevan dan terukur.</li>
+                    <li><strong>Perancangan (Design)</strong><br>Dalam tahap ini, tim guru seperti arsitek, merancang pengalaman belajar yang kreatif, kolaboratif, dan sesuai dengan minat murid. Mereka memilih metode pengajaran, strategi digital, dan membangun budaya belajar yang suportif.</li>
+                    <li><strong>Implementasi (Implement)</strong><br>Bu Nara mulai mengajar dengan rencana baru. Ia tidak sendirian. Guru lain turut mengamati, memberi masukan, dan bersama-sama mengevaluasi pembelajaran. Pertanyaannya: “Apa yang sudah berhasil? Apa yang perlu diperbaiki?”</li>
+                    <li><strong>Refleksi dan Perubahan (Measure, Reflect, Change)</strong><br>Di akhir siklus, seluruh tim duduk bersama. Mereka memeriksa bukti pembelajaran, melakukan refleksi jujur, dan menentukan perbaikan yang akan dilakukan di siklus selanjutnya.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🏫 B. Peran Kepala Sekolah: Si Pemimpin yang Belajar</h4>
+                <p class="mb-3 text-gray-700">Kepala sekolah dalam proses ini ibarat Kapten kapal pendidikan. Tapi bukan kapten otoriter. Ia adalah lead learner — pemimpin yang menjadi teladan dalam belajar dan berkolaborasi.</p>
+                <p class="mb-3 text-gray-700 mt-4">🧩 Empat Langkah Utama Kepala Sekolah dalam Membangun Inkuiri Kolaboratif</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li><strong>Assess</strong><br>Mengidentifikasi tantangan dan peluang dengan cara observasi, diskusi, survei, dan berbicara langsung dengan murid, guru, serta orang tua.</li>
+                    <li><strong>Design</strong><br>Merancang solusi secara kolektif. Fokusnya adalah menyusun program yang SMART (Spesifik, Measurable, Achievable, Realistic, Timely) dan berbagi tanggung jawab dengan semua pihak.</li>
+                    <li><strong>Implement</strong><br>Mendampingi proses pelaksanaan. Kepala sekolah hadir sebagai pendukung aktif, bukan sekadar pengawas. Ia mendorong dokumentasi, refleksi, dan kolaborasi yang jujur.</li>
+                    <li><strong>Measure, Reflect, Change</strong><br>Menilai keberhasilan, mengajak refleksi terbuka, serta mendorong perubahan nyata. Strategi yang berhasil harus dibagikan ke komunitas sekolah lain agar bisa direplikasi.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">💡 C. Esensi Kolaborasi: Kunci Menuju Pembelajaran Mendalam</h4>
+                <p class="mb-3 text-gray-700">Dalam dunia Bu Nara dan para guru lainnya, kolaborasi bukan hanya "kerja bareng", tapi kerja bersama yang bermakna.</p>
+                <p class="mb-3 text-gray-700 mt-4">Menurut para ahli:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Kolaborasi memerlukan komunikasi terbuka, kepercayaan, dan kesetaraan.</li>
+                    <li>Semua unsur sekolah—guru, kepala sekolah, murid, orang tua, bahkan masyarakat—ikut serta.</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">🧠 Mengapa Kepala Sekolah Harus Jadi Motor Kolaborasi?</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li><strong>Sebagai Teladan</strong><br>Sikap terbuka dan partisipatif kepala sekolah menular ke guru dan staf.</li>
+                    <li><strong>Meningkatkan Kualitas Pembelajaran</strong><br>Kolaborasi guru mempercepat inovasi metode pengajaran.</li>
+                    <li><strong>Menciptakan Lingkungan Positif</strong><br>Suasana sekolah jadi suportif, menyenangkan, dan produktif.</li>
+                    <li><strong>Keputusan Lebih Inklusif</strong><br>Semua pihak merasa memiliki arah dan kebijakan sekolah.</li>
+                    <li><strong>Menghadapi Tantangan Secara Kolektif</strong><br>Dunia pendidikan terus berubah. Kolaborasi membuat adaptasi lebih mudah.</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🔧 D. Strategi Praktis Mendorong Kolaborasi di Sekolah</h4>
+                <p class="mb-3 text-gray-700">🛠️ Berikut strategi jitu yang bisa diterapkan:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Membangun budaya kolaboratif sejak awal</li>
+                    <li>Menyediakan waktu dan forum khusus untuk kerja bersama</li>
+                    <li>Mendelegasikan dan memberdayakan tim-tim kerja</li>
+                    <li>Melibatkan semua pihak dalam keputusan</li>
+                    <li>Memberi penghargaan terhadap inisiatif kolaboratif</li>
+                    <li>Melakukan monitoring dan evaluasi rutin</li>
+                    <li>Melakukan perbaikan berbasis hasil evaluasi</li>
+                </ul>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">📊 E. Instrumen Evaluasi: Mengukur Bukan Sekadar Menilai</h4>
+                <p class="mb-3 text-gray-700">Evaluasi kolaborasi dilakukan dengan instrumen yang mencakup aspek:</p>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Identifikasi kebutuhan (assess)</li>
+                    <li>Rancangan program (design)</li>
+                    <li>Pelaksanaan (implement)</li>
+                    <li>Evaluasi dan perubahan (measure-reflect-change)</li>
+                </ul>
+                <p class="mb-3 text-gray-700 mt-4">Instrumen disusun dalam bentuk kuisioner dengan skala Likert (1–4), mencakup indikator seperti kejelasan tantangan, pelibatan pihak, pembagian tugas, keterlaksanaan aksi, refleksi bersama, dan dokumentasi hasil.</p>
+            </div>
+
+            <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-2">🧠 Penutup: Menghidupkan Semangat Belajar Melalui Kolaborasi</h4>
+                <p class="mb-3 text-gray-700">Jika diibaratkan cerita, Inkuiri Kolaboratif adalah petualangan. Tokohnya adalah kita semua: guru, kepala sekolah, murid, dan orang tua. Petanya adalah data pembelajaran. Jalurnya adalah refleksi. Tujuannya? Pembelajaran mendalam yang bermakna dan berdampak nyata.</p>
+                <p class="mb-3 text-gray-700">Dan seperti Bu Nara, kita semua bisa menjadi agen perubahan—asal berani terbuka, bekerja sama, dan terus belajar.</p>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="https://drive.google.com/drive/folders/1ZgO890OoYVU-Q6eNXW0YAeRj11buvMeb?usp=sharing" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition inline-flex items-center">
+                    <i class="fas fa-download mr-2"></i> Download File Modul 5
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-16 border-t">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-600">
+            <p>&copy; 2025 Platform Edukasi Pembelajaran Mendalam. Dibuat untuk Pendidikan Indonesia.</p>
+            <p>Created : Fudak Winduko</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html> 
